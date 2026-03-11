@@ -2,8 +2,7 @@ import os, json, re
 import requests
 
 MODEL = "gemini-2.5-flash-lite"
-API_ENDPOINT = f"https://aiplatform.googleapis.com/v1/publishers/google/models/{MODEL}:generateContent"
-
+API_ENDPOINT = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 def _call(prompt: str) -> str:
     api_key = os.environ["GEMINI_KEY"]
     url = f"{API_ENDPOINT}?key={api_key}"
